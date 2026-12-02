@@ -20,16 +20,10 @@ def conditional_independence_prune(bn, supp_vars, hyp_vars, ev_vars, irrelevant_
 
     if len(dsep_nodes) == 0:
         return S_split, irrelevant_sets
-    irrels = powerset(dsep_nodes, depth)
-    bigger = irrels[-1]
-    irrels.pop(0)
-    irrels.pop()
+    bigger = tuple(irrelevant_set) + tuple(dsep_nodes)
+    for k in range(len(S_split)):
+        S_split[k] = [s for s in S_split[k] if not set(s).issubset(bigger)]
 
-    for i in irrels:
-        try:
-            S_split[len(i) - 1].remove(i)
-        except ValueError:
-            pass  # do nothing!
     if bigger not in irrelevant_sets:
         irrelevant_sets.append(bigger)
     return S_split, irrelevant_sets

@@ -1,5 +1,6 @@
 from defeater_explanations.map_independence import *
 from defeater_explanations.prunes import *
+from defeater_explanations.utils import TOL
 
 
 def get_defeaters_brute_force(bn, ev_vars, hyp_vars, depth=np.inf):
@@ -56,22 +57,12 @@ def get_c_exp(bn, ev_vars, hyp_vars, hyp_vars_assign=None):
     post = ie.jointPosterior(set(hyp_vars))
 
     # Compute P(e)
-    ie = gum.ShaferShenoyInference(bn)
-    ie.setEvidence(ev_vars)
-    ie.makeInference()
-    p_e = ie.evidenceProbability()
-    if False and p_e < 0.0000001:
-        print("Should not enter here")
-        p_e = 0.0000001
-
-    post = post * p_e
     inst = gum.Instantiation(post)
     inst.fromdict(hyp_vars_assign)
-    P_eh = post.get(inst)
-    return post / P_eh
+    return post / post.get(inst)
 
 
-def get_defeaters_pgm(bn, ev_vars, hyp_vars, depth=np.inf, evaluate_singletons=False):
+def get_defeaters_pgm(bn, ev_vars, hyp_vars, depth=np.inf, evaluate_singletons=False, competitor_bound=True):
     # Check which are the supplementary variables
     variables = bn.names()
     supp_vars = []
@@ -98,7 +89,7 @@ def get_defeaters_pgm(bn, ev_vars, hyp_vars, depth=np.inf, evaluate_singletons=F
             supp_vars.append(i)
 
     if len(supp_vars) == 0:
-        return [], dsep_by_ev
+        return [], [tuple(dsep_by_ev)]
 
     # supp vars contains variables that are not dsep at this point
     # supp_vars_og contains all supplementary nodes
@@ -122,7 +113,7 @@ def get_defeaters_pgm(bn, ev_vars, hyp_vars, depth=np.inf, evaluate_singletons=F
     irrelevant_singletons = []
     if len(dsep_by_ev) > 0:
         irrelevant_sets.append(dsep_by_ev)
-        irrelevant_singletons = list(i)
+        irrelevant_singletons = list(dsep_by_ev)
 
     # Get the posterior and the argmax from the original MAP-query
     posterior = map_query(bn_pr, ev_vars=ev_vars, hyp_vars=hyp_vars)
@@ -141,17 +132,33 @@ def get_defeaters_pgm(bn, ev_vars, hyp_vars, depth=np.inf, evaluate_singletons=F
 
         to_prop = ev_vars.copy()
         to_prop.update(y)
-        ie_max = propagate_evidence(bn_pr, to_prop)
+        ie_max = propagate_evidence(bn_pr, to_prop, targets=supp_vars)
+        # To check whether P(r|e) > 0
+        ie_e = propagate_evidence(bn_pr, ev_vars, targets=supp_vars)
+        post_max = {j: ie_max.posterior(j) for j in supp_vars}
+
 
         relevant_singletons = []
         for j in supp_vars:
-            # If relevant
-            if ie_max.posterior(j).argmin()[1] == 0:
+            # Relevant if P(r|h*, e) = 0 and r is realistic, i.e., P(r|e) > 0
+            if np.any((ie_max.posterior(j).toarray() == 0) & (ie_e.posterior(j).toarray() > 0)):
                 relevant_sets.append((j,))
                 relevant_singletons.append(j)
         tmp = list_diff(supp_vars, relevant_singletons)
 
         omega_h = omega(hyp_vars, bn=bn_pr)
+        if competitor_bound:
+            # Proposition prop:competitor: h_i can only overtake h* for a node j if c_i = log(Pr(h_i | e) / Pr(h* | e))
+            # is larger than log Pr(r | h*, e) for some value r of j with Pr(r | e) > 0. Values of H are visited by
+            # decreasing Pr(h_i | e), so once no candidate passes this test, no later value can either
+            def c_value(h_i):
+                inst_c.fromdict(dict(zip(hyp_vars, list(h_i))))
+                return c_exp.get(inst_c)
+            omega_h = sorted(omega_h, key=c_value, reverse=True)
+            min_log_star = {}
+            for j in tmp:
+                p_star, p_e = post_max[j].toarray(), ie_e.posterior(j).toarray()
+                min_log_star[j] = math.log(p_star[p_e > 0].min())
         for h_i in omega_h:
             if len(tmp) == 0:
                 break
@@ -161,26 +168,29 @@ def get_defeaters_pgm(bn, ev_vars, hyp_vars, depth=np.inf, evaluate_singletons=F
             # print(y)
             to_prop = ev_vars.copy()
             to_prop.update(dict(zip(hyp_vars, list(h_i))))
-            ie = propagate_evidence(bn_pr, to_prop)
 
             inst_c.fromdict(to_prop)
             c_expon = c_exp.get(inst_c)
-            c_i = None
             if c_expon == 0:
-                c_i = -np.inf
+                continue  # Pr(h_i | e) = 0: h_i cannot become the MAP, and <h_i, e> cannot be propagated
             else:
                 c_i = math.log(c_expon)
+                cand = [j for j in tmp if min_log_star[j] < c_i] if competitor_bound else tmp
+                if not cand:
+                    break  # competitor bound: no remaining value of H can overtake h* for any candidate
+                ie = propagate_evidence(bn_pr, to_prop, targets=cand)
 
-            for j in tmp:
-                post_max = ie_max.posterior(j)
+
+            for j in cand:
                 post = None
                 try:
                     post = ie.posterior(j)
                 except:
                     continue
                 inst_h = gum.Instantiation(post)
-                while not inst_h.end() and (post.get(inst_h) / post_max.get(inst_h) <= 0 or not math.log(
-                        post.get(inst_h) / post_max.get(inst_h)) + c_i > 0):
+                # Addition: Relevant if P(r|h_i, e) = 0 or c_i + log(P(r|h_i, e)/P(r|h*, e)) > 0 or P(r|h*, e) = 0
+                while not inst_h.end() and (post_max[j].get(inst_h) == 0 or post.get(inst_h) / post_max[j].get(inst_h) <= 0 or not math.log(
+                        post.get(inst_h) / post_max[j].get(inst_h)) + c_i > TOL):
                     inst_h.inc()
                 if not inst_h.end():
                     relevant_sets.append((j,))
@@ -231,6 +241,8 @@ def get_defeaters_pgm(bn, ev_vars, hyp_vars, depth=np.inf, evaluate_singletons=F
     for i in range(1, len(S_split)):
         tmp = S_split[i]
         for j in tmp:
+            if j not in S_split[i] :
+                continue # Marked irrelevant by line 11
             # If relevant
             # print(list(j))
             if map_dependence(bn, set_R=list(j), ev_vars=ev_vars, hyp_vars=hyp_vars, hyp_vars_assign=y):
@@ -267,8 +279,10 @@ def hypothesis(bn, ev_vars, hyp_vars, depth=np.inf):
         if var not in list(ev_vars.keys()) and var not in hyp_vars:
             supp_vars.append(var)
 
-    # Delete the ones conditionally independent
-    bn_pr, dsep_by_ev = prune_network(bn, list(ev_vars.keys()), hyp_vars, supp_vars=supp_vars)
+    # Leave out the nodes d-separated from H by E (irrelevant, with JSD 0). The network is not pruned with
+    # prune_network: bn.erase() also removes the node from its children's CPTs, which changes the model
+    bn_pr = bn
+    dsep_by_ev = [i for i in supp_vars if bn.isIndependent(i, hyp_vars, list(ev_vars.keys()))]
     # print(dsep_by_ev)
 
     tmp = supp_vars
@@ -304,7 +318,8 @@ def hypothesis(bn, ev_vars, hyp_vars, depth=np.inf):
             for j in S_split[i]:
                 # If relevant
                 # print("Relevant:", list(j))
-                mapd = map_dependence(bn_pr, set_R=list(j), ev_vars=ev_vars, hyp_vars=hyp_vars, return_jsd=True)
+                mapd = map_dependence(bn_pr, set_R=list(j), ev_vars=ev_vars, hyp_vars=hyp_vars, return_jsd=True,
+                                      full_jsd = True)
                 to_ret.append((mapd[0], mapd[1], len(j)))
                 if not mapd[0]:
                     irr = irr + 1

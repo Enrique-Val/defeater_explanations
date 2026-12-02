@@ -4,6 +4,9 @@ import pyAgrum as gum
 import math
 import scipy
 
+TOL = 1e-9
+
+
 from itertools import chain, combinations, product
 
 
@@ -48,7 +51,7 @@ def map_query(bn, ev_vars, hyp_vars, alg="jt"):
     return propagate_evidence(bn, ev_vars, joint_targets=[hyp_vars], alg=alg).jointPosterior(set(hyp_vars))
 
 
-def propagate_evidence(bn, ev_vars, joint_targets=[], alg="jt"):
+def propagate_evidence(bn, ev_vars, joint_targets=[], alg="jt", targets=()):
     ie = gum.ShaferShenoyInference(bn)
     if alg == "gs":
         ie = gum.GibbsSampling(bn)
@@ -60,6 +63,8 @@ def propagate_evidence(bn, ev_vars, joint_targets=[], alg="jt"):
     for i in joint_targets:
         # Ignore if the target is not joint
         ie.addJointTarget(set(i))
+    for i in targets:
+        ie.addTarget(i)
     ie.setEvidence(ev_vars)
     ie.makeInference()
     return ie

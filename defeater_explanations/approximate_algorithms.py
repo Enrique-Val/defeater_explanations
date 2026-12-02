@@ -67,7 +67,7 @@ def hill_climbing(bn, ev_vars, hyp_vars, depth=np.inf):
                 dsep_nodes = []
                 added = False
                 for i in new_irrelevant_singletons.keys():
-                    if bn.isIndependent(i, hyp_vars, list(ev_vars.keys()) + current_copy):
+                    if bn.isIndependent(i, hyp_vars, list(ev_vars.keys()) + current_irrelevant_set):
                         dsep_nodes.append(i)
                         added = True
                 for k in dsep_nodes:
@@ -77,7 +77,7 @@ def hill_climbing(bn, ev_vars, hyp_vars, depth=np.inf):
                     dsep_nodes = []
                     added = False
                     for i in new_irrelevant_singletons.keys():
-                        if bn.isIndependent(i, hyp_vars, list(ev_vars.keys()) + current_copy):
+                        if bn.isIndependent(i, hyp_vars, list(ev_vars.keys()) + current_irrelevant_set):
                             dsep_nodes.append(i)
                             added = True
                     for k in dsep_nodes:
@@ -149,12 +149,12 @@ def hill_climbing_mb(bn, ev_vars, hyp_vars, depth=np.inf):
     new_irrelevant_singletons = irrelevant_singletons
     while current_depth < depth and len(irrelevant_singletons) > 0:
         irrelevant_singletons = new_irrelevant_singletons
-        for i in irrelevant_singletons:
+        for i in list(irrelevant_singletons):
             current_copy = current_irrelevant_set.copy()
             current_copy.append(i)
             # print(current_copy)
             irrel = map_independence(bn_pr, set_R=current_copy, ev_vars=ev_vars, hyp_vars=hyp_vars,
-                                     hyp_posterior=posterior, return_jsd=True)
+                                     hyp_posterior=posterior)
             new_irrelevant_singletons.remove(i)
             if irrel:
                 current_irrelevant_set.append(i)
