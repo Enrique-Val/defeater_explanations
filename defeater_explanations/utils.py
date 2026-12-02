@@ -116,3 +116,25 @@ def JSD(potential_1, potential_2):
     divergence = (scipy.stats.entropy(p, m) + scipy.stats.entropy(q, m)) / 2
 
     return divergence
+
+def potential_to_array(potential, names):
+    """The values of a pyAgrum Potential as a numpy array with one axis per variable, in the order of names.
+
+    toarray() does not use the order of the variables in the potential: it lists them in reverse. To be safe, the
+    order is checked on the first entries of the potential."""
+    seq = [potential.variable(i).name() for i in range(potential.nbrDim())]
+    arr = potential.toarray()
+    for axes in (list(reversed(seq)), seq):
+        out = np.transpose(arr, [axes.index(n) for n in names])
+        inst = gum.Instantiation(potential)
+        inst.setFirst()
+        ok = True
+        for _ in range(min(64, out.size)):
+            idx = tuple(inst.val(seq.index(n)) for n in names)
+            if abs(out[idx] - potential.get(inst)) > 1e-12:
+                ok = False
+                break
+            inst.inc()
+        if ok:
+            return out
+    raise ValueError("cannot match the axes of toarray() to the variables of the potential")
