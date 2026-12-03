@@ -1,0 +1,22 @@
+|H| = 1 (hypothesis_H1.csv, figure hyp.pdf)
+80 scenarios with subsets, 464 relevant and 724 irrelevant subsets
+KS statistic D = 0.827 (95% interval over scenarios 0.741 to 0.922)
+median maximum JSD: relevant 0.249, irrelevant 0.000; irrelevant subsets with maximum JSD above 0.1: 14.0%
+AUC > 0.5 in 27 of 27 scenarios with both kinds of subsets, mean 0.992; Wilcoxon signed-rank test p = 1.5e-08
+  size 1: D = 0.829
+  size 2: D = 0.821
+  size 3: D = 0.795
+  size 4: D = 0.728
+  size 5: D = 0.658
+
+|H| = 5 (hypothesis_H5.csv, figure hypH.pdf)
+100 scenarios with subsets, 2732 relevant and 1086 irrelevant subsets
+KS statistic D = 0.115 (95% interval over scenarios 0.077 to 0.232)
+median maximum JSD: relevant 0.693, irrelevant 0.693; irrelevant subsets with maximum JSD above 0.1: 97.0%
+AUC > 0.5 in 83 of 87 scenarios with both kinds of subsets, mean 0.823; Wilcoxon signed-rank test p = 2.2e-15
+  size 1: D = 0.173
+  size 2: D = 0.064
+  size 3: D = 0.092
+  size 4: D = 0.147
+  size 5: D = 0.168
+  size 6: D = 0.410

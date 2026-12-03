@@ -29,10 +29,14 @@ def map_dependence(bn, set_R, ev_vars, hyp_vars, hyp_vars_assign=None, hyp_poste
             y = posterior.argmax()[0][0]
     # Obtain domain of R
     omega_R = omega(set_R, bn=bn)
+    # Definition 1 only considers values r with Pr(r | e) > 0; pyAgrum does not always reject the others as evidence
+    p_r = potential_to_array(map_query(bn, ev_vars=ev_vars, hyp_vars=list(set_R)), list(set_R))
     # For each value assignment r in omega(R)
     jsd = 0
     dependent = False
     for value_assignment_r in omega_R:
+        if not p_r[tuple(bn.variableFromName(R).index(v) for R, v in zip(set_R, value_assignment_r))] > 0:
+            continue
         # Fill in values
         ev_vars_alt = ev_vars.copy()
         for i, value in enumerate(value_assignment_r):

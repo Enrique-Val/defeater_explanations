@@ -1,0 +1,432 @@
+2026-12-02 17:58:34 experiments ['hepatitis'], results in /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results, pyAgrum 1.11.0
+2026-12-02 17:58:34 experiments ['table2'], results in /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results, pyAgrum 1.11.0
+2026-12-02 17:58:34 ===== hepatitis
+g67'], results in /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results, pyAgrum 1.11.0
+2026-12-02 17:58:34 ===== table2
+2026-12-02 17:58:34 ===== fig67
+2026-12-02 17:58:34 experiments ['table5'], results in /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results, pyAgrum 1.11.0
+2026-12-02 17:58:34 experiments ['table4'], results in /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results, pyAgrum 1.11.0
+2026-12-02 17:58:34 ===== table5
+2026-12-02 17:58:34 ===== table4
+2026-12-02 17:58:34 table5 |S|=2 run 0: A2 0.01 s, HC JSD 0.00 s, HC MB 0.00 s; largest irrelevant set 1 / 1 / 1
+2026-12-02 17:58:34 table4 |S|=2 run 0: BF 0.01 s, A2 0.00 s
+2026-12-02 17:58:34 table5 |S|=2 run 1: A2 0.00 s, HC JSD 0.00 s, HC MB 0.00 s; largest irrelevant set 1 / 1 / 1
+2026-12-02 17:58:34 table4 |S|=2 run 1: BF 0.01 s, A2 0.01 s
+2026-12-02 17:58:34 table4 |S|=2 run 2: BF 0.01 s, A2 0.01 s
+2026-12-02 17:58:34 table4 |S|=2 run 3: BF 0.02 s, A2 0.00 s
+2026-12-02 17:58:34 table5 |S|=2 run 2: A2 0.02 s, HC JSD 0.02 s, HC MB 0.02 s; largest irrelevant set 2 / 2 / 2
+2026-12-02 17:58:34 table4 |S|=2 run 4: BF 0.01 s, A2 0.00 s
+2026-12-02 17:58:34 table4 |S|=2 run 5: BF 0.00 s, A2 0.00 s
+2026-12-02 17:58:34 table5 |S|=2 run 3: A2 0.01 s, HC JSD 0.01 s, HC MB 0.00 s; largest irrelevant set 2 / 2 / 2
+2026-12-02 17:58:34 table4 |S|=2 run 6: BF 0.02 s, A2 0.00 s
+2026-12-02 17:58:34 table4 |S|=2 run 7: BF 0.02 s, A2 0.00 s
+2026-12-02 17:58:34 table5 |S|=2 run 4: A2 0.01 s, HC JSD 0.01 s, HC MB 0.01 s; largest irrelevant set 2 / 2 / 2
+2026-12-02 17:58:34 table5 |S|=2 run 5: A2 0.00 s, HC JSD 0.00 s, HC MB 0.00 s; largest irrelevant set 2 / 2 / 2
+2026-12-02 17:58:34 table4 |S|=2 run 8: BF 0.01 s, A2 0.01 s
+2026-12-02 17:58:34 table4 |S|=2 run 9: BF 0.01 s, A2 0.01 s
+2026-12-02 17:58:34 table5 |S|=2 run 6: A2 0.01 s, HC JSD 0.02 s, HC MB 0.01 s; largest irrelevant set 2 / 2 / 2
+2026-12-02 17:58:34 table5 |S|=2 run 7: A2 0.01 s, HC JSD 0.01 s, HC MB 0.01 s; largest irrelevant set 2 / 2 / 2
+2026-12-02 17:58:34 table5 |S|=2 run 8: A2 0.00 s, HC JSD 0.00 s, HC MB 0.00 s; largest irrelevant set 1 / 1 / 1
+2026-12-02 17:58:34 table5 |S|=2 run 9: A2 0.00 s, HC JSD 0.00 s, HC MB 0.00 s; largest irrelevant set 2 / 2 / 2
+2026-12-02 17:58:34 fig67 |H|=1 scenario 1/100: 15 subsets (0 s so far)
+2026-12-02 17:58:34 fig67 |H|=1 scenario 2/100: 1 subsets (0 s so far)
+2026-12-02 17:58:34 table2 |H|=1 |S|=50 run 0: BF 0.19 s, A1 0.03 s
+2026-12-02 17:58:34 fig67 |H|=1 scenario 3/100: 3 subsets (0 s so far)
+2026-12-02 17:58:34 fig67 |H|=1 scenario 4/100: 1 subsets (0 s so far)
+2026-12-02 17:58:34 fig67 |H|=1 scenario 5/100: 0 subsets (0 s so far)
+2026-12-02 17:58:34 fig67 |H|=1 scenario 6/100: 7 subsets (0 s so far)
+2026-12-02 17:58:34 table2 |H|=1 |S|=50 run 1: BF 0.15 s, A1 0.02 s
+2026-12-02 17:58:34 table4 |S|=4 run 0: BF 0.30 s, A2 0.04 s
+2026-12-02 17:58:34 table4 |S|=4 run 1: BF 0.04 s, A2 0.03 s
+2026-12-02 17:58:34 table2 |H|=1 |S|=50 run 2: BF 0.14 s, A1 0.02 s
+2026-12-02 17:58:34 table5 |S|=6 run 0: A2 0.03 s, HC JSD 0.33 s, HC MB 0.02 s; largest irrelevant set 5 / 5 / 5
+2026-12-02 17:58:35 table4 |S|=4 run 2: BF 0.08 s, A2 0.07 s
+2026-12-02 17:58:35 table2 |H|=1 |S|=50 run 3: BF 0.14 s, A1 0.02 s
+2026-12-02 17:58:35 table4 |S|=4 run 3: BF 0.03 s, A2 0.01 s
+2026-12-02 17:58:35 table4 |S|=4 run 4: BF 0.02 s, A2 0.01 s
+2026-12-02 17:58:35 table2 |H|=1 |S|=50 run 4: BF 0.16 s, A1 0.02 s
+2026-12-02 17:58:35 table4 |S|=4 run 5: BF 0.15 s, A2 0.11 s
+2026-12-02 17:58:35 fig67 |H|=1 scenario 7/100: 31 subsets (1 s so far)
+2026-12-02 17:58:35 table4 |S|=4 run 6: BF 0.08 s, A2 0.07 s
+2026-12-02 17:58:35 table4 |S|=4 run 7: BF 0.04 s, A2 0.01 s
+2026-12-02 17:58:35 table4 |S|=4 run 8: BF 0.02 s, A2 0.01 s
+2026-12-02 17:58:35 table4 |S|=4 run 9: BF 0.08 s, A2 0.06 s
+2026-12-02 17:58:35 table2 |H|=1 |S|=50 run 5: BF 0.58 s, A1 0.06 s
+2026-12-02 17:58:36 table2 |H|=1 |S|=50 run 6: BF 0.16 s, A1 0.03 s
+2026-12-02 17:58:36 table2 |H|=1 |S|=50 run 7: BF 0.15 s, A1 0.02 s
+2026-12-02 17:58:36 table4 |S|=6 run 0: BF 0.58 s, A2 0.00 s
+2026-12-02 17:58:36 table2 |H|=1 |S|=50 run 8: BF 0.14 s, A1 0.02 s
+2026-12-02 17:58:36 hepatitis:
+Learned network: 20 nodes, 44 arcs (Table 1)
+
+Patient 1: {'age': '(40, 60]', 'sex': 'female', 'steroid': True, 'antivirals': False, 'fatigue': True, 'malaise': False, 'anorexia': False, 'liver_big': True, 'liver_firm': False, 'spleen_palpable': True, 'spiders': True, 'ascites': True, 'varices': False, 'histology': True}
+  Pr(class | e): die 0.829, live 0.171  -> MAP die
+  minimal relevant sets: []
+  maximal irrelevant sets: [('bilirubin', 'albumin', 'sgot', 'alk_phosphate', 'protime')]
+
+Patient 2: {'age': '(40, 60]', 'sex': 'female', 'steroid': True, 'antivirals': False, 'fatigue': False, 'malaise': False, 'anorexia': False, 'liver_big': False, 'liver_firm': True, 'spleen_palpable': False, 'spiders': True, 'ascites': False, 'varices': False, 'histology': True}
+  Pr(class | e): die 0.221, live 0.779  -> MAP live
+  minimal relevant sets: [('bilirubin', 'albumin'), ('bilirubin', 'alk_phosphate'), ('bilirubin', 'protime')]
+  maximal irrelevant sets: [('bilirubin', 'sgot'), ('albumin', 'sgot', 'alk_phosphate', 'protime')]
+
+Patient 1, the five tests together irrelevant: True
+Patient 2, {sgot, albumin, alk_phosphate, protime} irrelevant: True
+Patient 2 without liver_big, liver_firm, spleen_palpable and steroid ('patient 3'): {'age': '(40, 60]', 'sex': 'female', 'antivirals': False, 'fatigue': False, 'malaise': False, 'anorexia': False, 'spiders': True, 'ascites': False, 'varices': False, 'histology': True}
+  {sgot, albumin, alk_phosphate} irrelevant: False
+2026-12-02 17:58:37 table2 |H|=1 |S|=50 run 9: BF 0.50 s, A1 0.06 s  RESULTS DIFFER
+2026-12-02 17:58:37 table5 |S|=6 run 1: A2 1.57 s, HC JSD 0.32 s, HC MB 0.32 s; largest irrelevant set 6 / 6 / 6
+2026-12-02 17:58:37 table2 |H|=1 |S|=100 run 0: BF 0.63 s, A1 0.07 s
+2026-12-02 17:58:38 ===== hepatitis done in 4 s
+2026-12-02 17:58:38 all done; now run: python make_plots.py /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results
+2026-12-02 17:58:38 table5 |S|=6 run 2: A2 0.34 s, HC JSD 0.76 s, HC MB 0.50 s; largest irrelevant set 6 / 6 / 6
+2026-12-02 17:58:39 table2 |H|=1 |S|=100 run 1: BF 1.23 s, A1 0.09 s  RESULTS DIFFER
+2026-12-02 17:58:39 table4 |S|=6 run 1: BF 2.78 s, A2 0.18 s
+2026-12-02 17:58:39 table2 |H|=1 |S|=100 run 2: BF 0.26 s, A1 0.05 s
+2026-12-02 17:58:40 table5 |S|=6 run 3: A2 0.79 s, HC JSD 0.26 s, HC MB 0.25 s; largest irrelevant set 5 / 5 / 5
+2026-12-02 17:58:41 table2 |H|=1 |S|=100 run 3: BF 1.64 s, A1 0.11 s
+2026-12-02 17:58:41 table5 |S|=6 run 4: A2 0.05 s, HC JSD 1.46 s, HC MB 0.04 s; largest irrelevant set 6 / 6 / 6
+2026-12-02 17:58:41 table5 |S|=6 run 5: A2 0.01 s, HC JSD 0.00 s, HC MB 0.00 s; largest irrelevant set 3 / 3 / 3
+2026-12-02 17:58:42 table5 |S|=6 run 6: A2 0.13 s, HC JSD 0.25 s, HC MB 0.19 s; largest irrelevant set 4 / 4 / 4
+2026-12-02 17:58:42 table2 |H|=1 |S|=100 run 4: BF 1.18 s, A1 0.09 s
+2026-12-02 17:58:43 table5 |S|=6 run 7: A2 0.13 s, HC JSD 0.57 s, HC MB 0.07 s; largest irrelevant set 5 / 5 / 5
+2026-12-02 17:58:43 fig67 |H|=1 scenario 8/100: 63 subsets (9 s so far)
+2026-12-02 17:58:43 table4 |S|=6 run 2: BF 4.54 s, A2 0.04 s
+2026-12-02 17:58:44 fig67 |H|=1 scenario 9/100: 15 subsets (10 s so far)
+2026-12-02 17:58:44 fig67 |H|=1 scenario 10/100: 0 subsets (10 s so far)
+2026-12-02 17:58:44 fig67 |H|=1 scenario 11/100: 0 subsets (10 s so far)
+2026-12-02 17:58:44 fig67 |H|=1 scenario 12/100: 3 subsets (10 s so far)
+2026-12-02 17:58:44 fig67 |H|=1 scenario 13/100: 3 subsets (10 s so far)
+2026-12-02 17:58:44 fig67 |H|=1 scenario 14/100: 1 subsets (10 s so far)
+2026-12-02 17:58:44 fig67 |H|=1 scenario 15/100: 3 subsets (10 s so far)
+2026-12-02 17:58:44 table2 |H|=1 |S|=100 run 5: BF 1.75 s, A1 0.12 s
+2026-12-02 17:58:44 table2 |H|=1 |S|=100 run 6: BF 0.23 s, A1 0.05 s
+2026-12-02 17:58:45 table2 |H|=1 |S|=100 run 7: BF 0.44 s, A1 0.05 s
+2026-12-02 17:58:45 fig67 |H|=1 scenario 16/100: 31 subsets (11 s so far)
+2026-12-02 17:58:45 fig67 |H|=1 scenario 17/100: 0 subsets (11 s so far)
+2026-12-02 17:58:45 fig67 |H|=1 scenario 18/100: 1 subsets (11 s so far)
+2026-12-02 17:58:45 table5 |S|=6 run 8: A2 0.26 s, HC JSD 1.70 s, HC MB 0.13 s; largest irrelevant set 6 / 6 / 6
+2026-12-02 17:58:45 table5 |S|=6 run 9: A2 0.00 s, HC JSD 0.00 s, HC MB 0.00 s; largest irrelevant set 5 / 5 / 5
+2026-12-02 17:58:45 table2 |H|=1 |S|=100 run 8: BF 0.54 s, A1 0.06 s
+2026-12-02 17:58:47 fig67 |H|=1 scenario 19/100: 63 subsets (13 s so far)
+2026-12-02 17:58:47 table2 |H|=1 |S|=100 run 9: BF 1.81 s, A1 0.12 s
+2026-12-02 17:58:48 table4 |S|=6 run 3: BF 4.46 s, A2 0.12 s
+2026-12-02 17:58:50 table4 |S|=6 run 4: BF 1.23 s, A2 0.91 s
+2026-12-02 17:58:50 table2 |H|=1 |S|=150 run 0: BF 2.96 s, A1 0.17 s
+2026-12-02 17:58:51 table4 |S|=6 run 5: BF 0.44 s, A2 0.11 s
+2026-12-02 17:58:51 fig67 |H|=1 scenario 20/100: 63 subsets (17 s so far)
+2026-12-02 17:58:51 fig67 |H|=1 scenario 21/100: 3 subsets (17 s so far)
+2026-12-02 17:58:51 fig67 |H|=1 scenario 22/100: 3 subsets (17 s so far)
+2026-12-02 17:58:52 fig67 |H|=1 scenario 23/100: 31 subsets (18 s so far)
+2026-12-02 17:58:52 fig67 |H|=1 scenario 24/100: 15 subsets (18 s so far)
+2026-12-02 17:58:52 fig67 |H|=1 scenario 25/100: 7 subsets (18 s so far)
+2026-12-02 17:58:52 fig67 |H|=1 scenario 26/100: 3 subsets (18 s so far)
+2026-12-02 17:58:53 fig67 |H|=1 scenario 27/100: 31 subsets (19 s so far)
+2026-12-02 17:58:53 fig67 |H|=1 scenario 28/100: 0 subsets (19 s so far)
+2026-12-02 17:58:53 table4 |S|=6 run 6: BF 1.28 s, A2 1.01 s
+2026-12-02 17:58:53 table2 |H|=1 |S|=150 run 1: BF 2.74 s, A1 0.15 s
+2026-12-02 17:58:54 table4 |S|=6 run 7: BF 1.18 s, A2 0.06 s
+2026-12-02 17:58:56 table2 |H|=1 |S|=150 run 2: BF 2.54 s, A1 0.19 s
+2026-12-02 17:58:56 table4 |S|=6 run 8: BF 0.96 s, A2 0.93 s
+2026-12-02 17:58:57 fig67 |H|=1 scenario 29/100: 63 subsets (23 s so far)
+2026-12-02 17:58:57 fig67 |H|=1 scenario 30/100: 15 subsets (23 s so far)
+2026-12-02 17:58:57 fig67 |H|=1 scenario 31/100: 15 subsets (24 s so far)
+2026-12-02 17:58:57 fig67 |H|=1 scenario 32/100: 0 subsets (24 s so far)
+2026-12-02 17:58:58 fig67 |H|=1 scenario 33/100: 15 subsets (24 s so far)
+2026-12-02 17:58:58 fig67 |H|=1 scenario 34/100: 7 subsets (24 s so far)
+2026-12-02 17:58:58 fig67 |H|=1 scenario 35/100: 3 subsets (24 s so far)
+2026-12-02 17:58:58 fig67 |H|=1 scenario 36/100: 0 subsets (24 s so far)
+2026-12-02 17:58:58 fig67 |H|=1 scenario 37/100: 0 subsets (24 s so far)
+2026-12-02 17:58:58 fig67 |H|=1 scenario 38/100: 1 subsets (24 s so far)
+2026-12-02 17:58:58 table4 |S|=6 run 9: BF 0.95 s, A2 0.89 s
+2026-12-02 17:58:59 table2 |H|=1 |S|=150 run 3: BF 2.61 s, A1 0.18 s
+2026-12-02 17:59:02 table2 |H|=1 |S|=150 run 4: BF 2.92 s, A1 0.22 s
+2026-12-02 17:59:02 fig67 |H|=1 scenario 39/100: 63 subsets (29 s so far)
+2026-12-02 17:59:03 fig67 |H|=1 scenario 40/100: 15 subsets (29 s so far)
+2026-12-02 17:59:03 fig67 |H|=1 scenario 41/100: 3 subsets (29 s so far)
+2026-12-02 17:59:03 fig67 |H|=1 scenario 42/100: 15 subsets (29 s so far)
+2026-12-02 17:59:04 fig67 |H|=1 scenario 43/100: 31 subsets (30 s so far)
+2026-12-02 17:59:05 table2 |H|=1 |S|=150 run 5: BF 2.96 s, A1 0.21 s
+2026-12-02 17:59:06 fig67 |H|=1 scenario 44/100: 31 subsets (32 s so far)
+2026-12-02 17:59:06 fig67 |H|=1 scenario 45/100: 3 subsets (32 s so far)
+2026-12-02 17:59:06 fig67 |H|=1 scenario 46/100: 1 subsets (32 s so far)
+2026-12-02 17:59:06 fig67 |H|=1 scenario 47/100: 15 subsets (32 s so far)
+2026-12-02 17:59:06 fig67 |H|=1 scenario 48/100: 1 subsets (32 s so far)
+2026-12-02 17:59:06 fig67 |H|=1 scenario 49/100: 7 subsets (32 s so far)
+2026-12-02 17:59:06 fig67 |H|=1 scenario 50/100: 1 subsets (32 s so far)
+2026-12-02 17:59:06 fig67 |H|=1 scenario 51/100: 1 subsets (32 s so far)
+2026-12-02 17:59:06 fig67 |H|=1 scenario 52/100: 1 subsets (32 s so far)
+2026-12-02 17:59:07 fig67 |H|=1 scenario 53/100: 31 subsets (33 s so far)
+2026-12-02 17:59:08 table2 |H|=1 |S|=150 run 6: BF 2.85 s, A1 0.15 s
+2026-12-02 17:59:09 fig67 |H|=1 scenario 54/100: 31 subsets (35 s so far)
+2026-12-02 17:59:09 fig67 |H|=1 scenario 55/100: 15 subsets (35 s so far)
+2026-12-02 17:59:09 fig67 |H|=1 scenario 56/100: 1 subsets (35 s so far)
+2026-12-02 17:59:10 table4 |S|=8 run 0: BF 12.45 s, A2 0.03 s
+2026-12-02 17:59:11 fig67 |H|=1 scenario 57/100: 31 subsets (37 s so far)
+2026-12-02 17:59:11 table2 |H|=1 |S|=150 run 7: BF 2.93 s, A1 0.19 s
+2026-12-02 17:59:11 fig67 |H|=1 scenario 58/100: 15 subsets (37 s so far)
+2026-12-02 17:59:11 fig67 |H|=1 scenario 59/100: 0 subsets (37 s so far)
+2026-12-02 17:59:11 fig67 |H|=1 scenario 60/100: 0 subsets (37 s so far)
+2026-12-02 17:59:11 fig67 |H|=1 scenario 61/100: 3 subsets (37 s so far)
+2026-12-02 17:59:11 fig67 |H|=1 scenario 62/100: 0 subsets (37 s so far)
+2026-12-02 17:59:11 fig67 |H|=1 scenario 63/100: 3 subsets (37 s so far)
+2026-12-02 17:59:11 fig67 |H|=1 scenario 64/100: 1 subsets (37 s so far)
+2026-12-02 17:59:11 fig67 |H|=1 scenario 65/100: 15 subsets (38 s so far)
+2026-12-02 17:59:12 fig67 |H|=1 scenario 66/100: 15 subsets (38 s so far)
+2026-12-02 17:59:12 fig67 |H|=1 scenario 67/100: 15 subsets (38 s so far)
+2026-12-02 17:59:12 fig67 |H|=1 scenario 68/100: 0 subsets (38 s so far)
+2026-12-02 17:59:12 fig67 |H|=1 scenario 69/100: 3 subsets (38 s so far)
+2026-12-02 17:59:13 fig67 |H|=1 scenario 70/100: 31 subsets (39 s so far)
+2026-12-02 17:59:13 fig67 |H|=1 scenario 71/100: 0 subsets (39 s so far)
+2026-12-02 17:59:13 fig67 |H|=1 scenario 72/100: 3 subsets (39 s so far)
+2026-12-02 17:59:13 fig67 |H|=1 scenario 73/100: 7 subsets (40 s so far)
+2026-12-02 17:59:13 fig67 |H|=1 scenario 74/100: 3 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 75/100: 15 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 76/100: 15 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 77/100: 0 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 78/100: 7 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 79/100: 0 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 80/100: 1 subsets (40 s so far)
+2026-12-02 17:59:14 table2 |H|=1 |S|=150 run 8: BF 2.77 s, A1 0.17 s
+2026-12-02 17:59:14 fig67 |H|=1 scenario 81/100: 7 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 82/100: 0 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 83/100: 7 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 84/100: 3 subsets (40 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 85/100: 15 subsets (41 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 86/100: 0 subsets (41 s so far)
+2026-12-02 17:59:14 fig67 |H|=1 scenario 87/100: 3 subsets (41 s so far)
+2026-12-02 17:59:15 fig67 |H|=1 scenario 88/100: 15 subsets (41 s so far)
+2026-12-02 17:59:15 fig67 |H|=1 scenario 89/100: 1 subsets (41 s so far)
+2026-12-02 17:59:15 fig67 |H|=1 scenario 90/100: 0 subsets (41 s so far)
+2026-12-02 17:59:15 fig67 |H|=1 scenario 91/100: 0 subsets (41 s so far)
+2026-12-02 17:59:17 table2 |H|=1 |S|=150 run 9: BF 2.92 s, A1 0.17 s
+2026-12-02 17:59:20 table2 |H|=1 |S|=200 run 0: BF 2.92 s, A1 0.32 s
+2026-12-02 17:59:23 fig67 |H|=1 scenario 92/100: 63 subsets (49 s so far)
+2026-12-02 17:59:23 fig67 |H|=1 scenario 93/100: 0 subsets (49 s so far)
+2026-12-02 17:59:23 fig67 |H|=1 scenario 94/100: 3 subsets (49 s so far)
+2026-12-02 17:59:24 fig67 |H|=1 scenario 95/100: 31 subsets (50 s so far)
+2026-12-02 17:59:24 fig67 |H|=1 scenario 96/100: 7 subsets (50 s so far)
+2026-12-02 17:59:24 table2 |H|=1 |S|=200 run 1: BF 3.29 s, A1 0.39 s
+2026-12-02 17:59:24 table4 |S|=8 run 1: BF 13.41 s, A2 0.35 s
+2026-12-02 17:59:24 table2 |H|=1 |S|=200 run 2: BF 0.25 s, A1 0.09 s
+2026-12-02 17:59:27 fig67 |H|=1 scenario 97/100: 31 subsets (53 s so far)
+2026-12-02 17:59:27 fig67 |H|=1 scenario 98/100: 15 subsets (54 s so far)
+2026-12-02 17:59:27 fig67 |H|=1 scenario 99/100: 7 subsets (54 s so far)
+2026-12-02 17:59:28 fig67 |H|=1 scenario 100/100: 15 subsets (54 s so far)
+2026-12-02 17:59:29 table2 |H|=1 |S|=200 run 3: BF 3.84 s, A1 0.40 s  RESULTS DIFFER
+2026-12-02 17:59:29 fig67 |H|=5 scenario 1/100: 31 subsets (2 s so far)
+2026-12-02 17:59:31 fig67 |H|=5 scenario 2/100: 31 subsets (3 s so far)
+2026-12-02 17:59:32 table2 |H|=1 |S|=200 run 4: BF 2.74 s, A1 0.30 s
+2026-12-02 17:59:36 table2 |H|=1 |S|=200 run 5: BF 4.40 s, A1 0.34 s
+2026-12-02 17:59:40 table2 |H|=1 |S|=200 run 6: BF 2.91 s, A1 0.36 s
+2026-12-02 17:59:41 fig67 |H|=5 scenario 3/100: 63 subsets (14 s so far)
+2026-12-02 17:59:41 fig67 |H|=5 scenario 4/100: 3 subsets (14 s so far)
+2026-12-02 17:59:42 fig67 |H|=5 scenario 5/100: 15 subsets (14 s so far)
+2026-12-02 17:59:44 table2 |H|=1 |S|=200 run 7: BF 4.05 s, A1 0.44 s
+2026-12-02 17:59:45 fig67 |H|=5 scenario 6/100: 31 subsets (17 s so far)
+2026-12-02 17:59:45 fig67 |H|=5 scenario 7/100: 15 subsets (17 s so far)
+2026-12-02 17:59:47 table2 |H|=1 |S|=200 run 8: BF 2.72 s, A1 0.38 s  RESULTS DIFFER
+2026-12-02 17:59:50 fig67 |H|=5 scenario 8/100: 63 subsets (23 s so far)
+2026-12-02 17:59:51 table2 |H|=1 |S|=200 run 9: BF 2.93 s, A1 0.36 s
+2026-12-02 17:59:51 table2 |H|=5 |S|=50 run 0: BF 0.39 s, A1 0.13 s
+2026-12-02 17:59:52 table2 |H|=5 |S|=50 run 1: BF 0.63 s, A1 0.10 s
+2026-12-02 17:59:52 table2 |H|=5 |S|=50 run 2: BF 0.44 s, A1 0.06 s
+2026-12-02 17:59:53 table2 |H|=5 |S|=50 run 3: BF 0.32 s, A1 0.07 s
+2026-12-02 17:59:53 table2 |H|=5 |S|=50 run 4: BF 0.34 s, A1 0.08 s
+2026-12-02 17:59:54 table2 |H|=5 |S|=50 run 5: BF 0.40 s, A1 0.06 s
+2026-12-02 17:59:54 table2 |H|=5 |S|=50 run 6: BF 0.51 s, A1 0.09 s  RESULTS DIFFER
+2026-12-02 17:59:55 table2 |H|=5 |S|=50 run 7: BF 0.31 s, A1 0.05 s
+2026-12-02 17:59:55 table2 |H|=5 |S|=50 run 8: BF 0.39 s, A1 0.13 s
+2026-12-02 17:59:56 table2 |H|=5 |S|=50 run 9: BF 0.59 s, A1 0.24 s
+2026-12-02 17:59:58 table2 |H|=5 |S|=100 run 0: BF 1.85 s, A1 0.26 s
+2026-12-02 18:00:00 table2 |H|=5 |S|=100 run 1: BF 1.89 s, A1 0.19 s
+2026-12-02 18:00:01 table2 |H|=5 |S|=100 run 2: BF 0.70 s, A1 0.14 s
+2026-12-02 18:00:03 fig67 |H|=5 scenario 9/100: 63 subsets (35 s so far)
+2026-12-02 18:00:03 table2 |H|=5 |S|=100 run 3: BF 1.92 s, A1 0.52 s
+2026-12-02 18:00:04 fig67 |H|=5 scenario 10/100: 15 subsets (36 s so far)
+2026-12-02 18:00:06 fig67 |H|=5 scenario 11/100: 31 subsets (38 s so far)
+2026-12-02 18:00:06 table2 |H|=5 |S|=100 run 4: BF 1.76 s, A1 0.47 s
+2026-12-02 18:00:07 table2 |H|=5 |S|=100 run 5: BF 1.59 s, A1 0.22 s
+2026-12-02 18:00:10 table2 |H|=5 |S|=100 run 6: BF 1.82 s, A1 0.28 s
+2026-12-02 18:00:11 table2 |H|=5 |S|=100 run 7: BF 1.11 s, A1 0.20 s
+2026-12-02 18:00:12 fig67 |H|=5 scenario 12/100: 63 subsets (45 s so far)
+2026-12-02 18:00:13 table2 |H|=5 |S|=100 run 8: BF 1.55 s, A1 0.31 s
+2026-12-02 18:00:15 table2 |H|=5 |S|=100 run 9: BF 1.73 s, A1 0.26 s
+2026-12-02 18:00:18 table2 |H|=5 |S|=150 run 0: BF 2.82 s, A1 0.44 s  RESULTS DIFFER
+2026-12-02 18:00:22 table2 |H|=5 |S|=150 run 1: BF 2.88 s, A1 0.72 s
+2026-12-02 18:00:25 table2 |H|=5 |S|=150 run 2: BF 2.96 s, A1 0.64 s
+2026-12-02 18:00:28 fig67 |H|=5 scenario 13/100: 63 subsets (60 s so far)
+2026-12-02 18:00:29 table2 |H|=5 |S|=150 run 3: BF 2.99 s, A1 0.80 s
+2026-12-02 18:00:33 table2 |H|=5 |S|=150 run 4: BF 2.43 s, A1 0.56 s
+2026-12-02 18:00:33 fig67 |H|=5 scenario 14/100: 63 subsets (66 s so far)
+2026-12-02 18:00:34 fig67 |H|=5 scenario 15/100: 15 subsets (66 s so far)
+2026-12-02 18:00:34 fig67 |H|=5 scenario 16/100: 15 subsets (66 s so far)
+2026-12-02 18:00:37 fig67 |H|=5 scenario 17/100: 15 subsets (69 s so far)
+2026-12-02 18:00:37 table2 |H|=5 |S|=150 run 5: BF 3.15 s, A1 0.71 s
+2026-12-02 18:00:41 table2 |H|=5 |S|=150 run 6: BF 3.01 s, A1 0.78 s
+2026-12-02 18:00:45 table2 |H|=5 |S|=150 run 7: BF 3.00 s, A1 0.56 s
+2026-12-02 18:00:48 table2 |H|=5 |S|=150 run 8: BF 2.70 s, A1 0.51 s
+2026-12-02 18:00:51 table2 |H|=5 |S|=150 run 9: BF 3.10 s, A1 0.37 s
+2026-12-02 18:00:53 fig67 |H|=5 scenario 18/100: 63 subsets (85 s so far)
+2026-12-02 18:00:53 fig67 |H|=5 scenario 19/100: 1 subsets (85 s so far)
+2026-12-02 18:00:54 fig67 |H|=5 scenario 20/100: 15 subsets (86 s so far)
+2026-12-02 18:00:56 table2 |H|=5 |S|=200 run 0: BF 2.83 s, A1 2.34 s
+2026-12-02 18:01:01 fig67 |H|=5 scenario 21/100: 63 subsets (93 s so far)
+2026-12-02 18:01:02 table2 |H|=5 |S|=200 run 1: BF 4.19 s, A1 1.84 s  RESULTS DIFFER
+2026-12-02 18:01:03 table5 |S|=10 run 0: A2 37.88 s, HC JSD 93.19 s, HC MB 7.77 s; largest irrelevant set 10 / 10 / 10
+2026-12-02 18:01:05 fig67 |H|=5 scenario 22/100: 63 subsets (98 s so far)
+2026-12-02 18:01:06 table2 |H|=5 |S|=200 run 2: BF 2.78 s, A1 0.87 s
+2026-12-02 18:01:08 fig67 |H|=5 scenario 23/100: 31 subsets (100 s so far)
+2026-12-02 18:01:11 table2 |H|=5 |S|=200 run 3: BF 3.39 s, A1 1.37 s
+2026-12-02 18:01:15 table2 |H|=5 |S|=200 run 4: BF 2.73 s, A1 1.68 s
+2026-12-02 18:01:17 fig67 |H|=5 scenario 24/100: 63 subsets (109 s so far)
+2026-12-02 18:01:19 table4 |S|=8 run 2: BF 63.96 s, A2 50.48 s
+2026-12-02 18:01:21 fig67 |H|=5 scenario 25/100: 63 subsets (113 s so far)
+2026-12-02 18:01:22 table2 |H|=5 |S|=200 run 5: BF 5.38 s, A1 1.44 s
+2026-12-02 18:01:26 fig67 |H|=5 scenario 26/100: 63 subsets (118 s so far)
+2026-12-02 18:01:27 table2 |H|=5 |S|=200 run 6: BF 3.53 s, A1 0.99 s
+2026-12-02 18:01:29 fig67 |H|=5 scenario 27/100: 63 subsets (122 s so far)
+2026-12-02 18:01:30 table4 |S|=8 run 3: BF 6.69 s, A2 4.81 s
+2026-12-02 18:01:32 table2 |H|=5 |S|=200 run 7: BF 3.66 s, A1 1.41 s  RESULTS DIFFER
+2026-12-02 18:01:33 fig67 |H|=5 scenario 28/100: 31 subsets (125 s so far)
+2026-12-02 18:01:38 table4 |S|=8 run 4: BF 7.32 s, A2 0.04 s
+2026-12-02 18:01:38 table2 |H|=5 |S|=200 run 8: BF 4.22 s, A1 1.99 s
+2026-12-02 18:01:43 table2 |H|=5 |S|=200 run 9: BF 4.21 s, A1 1.29 s
+2026-12-02 18:01:45 fig67 |H|=5 scenario 29/100: 63 subsets (137 s so far)
+2026-12-02 18:01:45 table2 |H|=10 |S|=50 run 0: BF 0.87 s, A1 0.84 s
+2026-12-02 18:01:46 table4 |S|=8 run 5: BF 6.70 s, A2 2.01 s
+2026-12-02 18:01:47 table2 |H|=10 |S|=50 run 1: BF 0.66 s, A1 1.37 s
+2026-12-02 18:01:50 table2 |H|=10 |S|=50 run 2: BF 0.61 s, A1 1.75 s
+2026-12-02 18:01:52 table2 |H|=10 |S|=50 run 3: BF 0.85 s, A1 1.31 s
+2026-12-02 18:01:52 table2 |H|=10 |S|=50 run 4: BF 0.59 s, A1 0.13 s
+2026-12-02 18:01:54 fig67 |H|=5 scenario 30/100: 63 subsets (146 s so far)
+2026-12-02 18:01:54 fig67 |H|=5 scenario 31/100: 3 subsets (146 s so far)
+2026-12-02 18:01:54 table2 |H|=10 |S|=50 run 5: BF 0.86 s, A1 1.01 s
+2026-12-02 18:01:55 fig67 |H|=5 scenario 32/100: 15 subsets (147 s so far)
+2026-12-02 18:01:55 table2 |H|=10 |S|=50 run 6: BF 0.54 s, A1 0.27 s
+2026-12-02 18:01:56 table2 |H|=10 |S|=50 run 7: BF 0.63 s, A1 0.26 s
+2026-12-02 18:01:57 fig67 |H|=5 scenario 33/100: 31 subsets (149 s so far)
+2026-12-02 18:01:57 table2 |H|=10 |S|=50 run 8: BF 0.61 s, A1 0.86 s
+2026-12-02 18:01:58 table2 |H|=10 |S|=50 run 9: BF 0.57 s, A1 0.37 s
+2026-12-02 18:01:59 fig67 |H|=5 scenario 34/100: 31 subsets (152 s so far)
+2026-12-02 18:02:08 fig67 |H|=5 scenario 35/100: 63 subsets (161 s so far)
+2026-12-02 18:02:09 table2 |H|=10 |S|=100 run 0: BF 2.07 s, A1 8.30 s  RESULTS DIFFER
+2026-12-02 18:02:11 table2 |H|=10 |S|=100 run 1: BF 1.79 s, A1 0.84 s
+2026-12-02 18:02:16 fig67 |H|=5 scenario 36/100: 63 subsets (168 s so far)
+2026-12-02 18:02:20 table2 |H|=10 |S|=100 run 2: BF 2.05 s, A1 6.44 s
+2026-12-02 18:02:34 table2 |H|=10 |S|=100 run 3: BF 2.02 s, A1 11.78 s
+2026-12-02 18:02:35 fig67 |H|=5 scenario 37/100: 63 subsets (187 s so far)
+2026-12-02 18:02:37 table2 |H|=10 |S|=100 run 4: BF 1.82 s, A1 1.22 s
+2026-12-02 18:02:39 table2 |H|=10 |S|=100 run 5: BF 1.73 s, A1 0.35 s
+2026-12-02 18:02:49 table2 |H|=10 |S|=100 run 6: BF 2.05 s, A1 8.52 s  RESULTS DIFFER
+2026-12-02 18:02:50 table4 |S|=8 run 6: BF 63.71 s, A2 0.15 s
+2026-12-02 18:02:50 table5 |S|=10 run 1: A2 0.36 s, HC JSD 106.27 s, HC MB 0.08 s; largest irrelevant set 10 / 10 / 10
+2026-12-02 18:02:54 fig67 |H|=5 scenario 38/100: 63 subsets (206 s so far)
+2026-12-02 18:02:55 table2 |H|=10 |S|=100 run 7: BF 2.09 s, A1 3.71 s
+2026-12-02 18:02:57 table4 |S|=8 run 7: BF 5.53 s, A2 1.22 s
+2026-12-02 18:03:00 fig67 |H|=5 scenario 39/100: 63 subsets (212 s so far)
+2026-12-02 18:03:01 fig67 |H|=5 scenario 40/100: 15 subsets (213 s so far)
+2026-12-02 18:03:05 fig67 |H|=5 scenario 41/100: 63 subsets (217 s so far)
+2026-12-02 18:03:05 fig67 |H|=5 scenario 42/100: 7 subsets (217 s so far)
+2026-12-02 18:03:08 table2 |H|=10 |S|=100 run 8: BF 2.07 s, A1 10.77 s
+2026-12-02 18:03:14 fig67 |H|=5 scenario 43/100: 63 subsets (226 s so far)
+2026-12-02 18:03:14 fig67 |H|=5 scenario 44/100: 15 subsets (227 s so far)
+2026-12-02 18:03:15 table2 |H|=10 |S|=100 run 9: BF 1.96 s, A1 4.48 s
+2026-12-02 18:03:16 fig67 |H|=5 scenario 45/100: 31 subsets (228 s so far)
+2026-12-02 18:03:18 fig67 |H|=5 scenario 46/100: 31 subsets (230 s so far)
+2026-12-02 18:03:19 fig67 |H|=5 scenario 47/100: 15 subsets (231 s so far)
+2026-12-02 18:03:25 fig67 |H|=5 scenario 48/100: 31 subsets (237 s so far)
+2026-12-02 18:03:28 table2 |H|=10 |S|=150 run 0: BF 3.03 s, A1 10.33 s
+2026-12-02 18:03:29 fig67 |H|=5 scenario 49/100: 31 subsets (241 s so far)
+2026-12-02 18:03:29 fig67 |H|=5 scenario 50/100: 15 subsets (242 s so far)
+2026-12-02 18:03:35 table2 |H|=10 |S|=150 run 1: BF 2.72 s, A1 4.00 s  RESULTS DIFFER
+2026-12-02 18:03:36 fig67 |H|=5 scenario 51/100: 63 subsets (249 s so far)
+2026-12-02 18:03:37 fig67 |H|=5 scenario 52/100: 15 subsets (249 s so far)
+2026-12-02 18:03:40 table5 |S|=10 run 2: A2 0.19 s, HC JSD 37.06 s, HC MB 12.37 s; largest irrelevant set 10 / 10 / 10
+2026-12-02 18:03:40 table5 |S|=10 run 3: A2 0.29 s, HC JSD 0.11 s, HC MB 0.06 s; largest irrelevant set 6 / 6 / 6
+2026-12-02 18:03:44 table5 |S|=10 run 4: A2 0.54 s, HC JSD 1.39 s, HC MB 1.37 s; largest irrelevant set 7 / 7 / 7
+2026-12-02 18:03:45 table5 |S|=10 run 5: A2 0.19 s, HC JSD 1.04 s, HC MB 0.05 s; largest irrelevant set 7 / 7 / 7
+2026-12-02 18:03:48 table2 |H|=10 |S|=150 run 2: BF 2.97 s, A1 10.29 s
+2026-12-02 18:03:52 fig67 |H|=5 scenario 53/100: 63 subsets (264 s so far)
+2026-12-02 18:03:54 fig67 |H|=5 scenario 54/100: 31 subsets (267 s so far)
+2026-12-02 18:03:55 fig67 |H|=5 scenario 55/100: 15 subsets (267 s so far)
+2026-12-02 18:03:57 fig67 |H|=5 scenario 56/100: 31 subsets (269 s so far)
+2026-12-02 18:04:01 fig67 |H|=5 scenario 57/100: 31 subsets (273 s so far)
+2026-12-02 18:04:01 fig67 |H|=5 scenario 58/100: 3 subsets (273 s so far)
+2026-12-02 18:04:02 table5 |S|=10 run 6: A2 0.82 s, HC JSD 13.79 s, HC MB 2.09 s; largest irrelevant set 9 / 9 / 9
+2026-12-02 18:04:05 fig67 |H|=5 scenario 59/100: 31 subsets (277 s so far)
+2026-12-02 18:04:09 table2 |H|=10 |S|=150 run 3: BF 3.48 s, A1 17.47 s
+2026-12-02 18:04:16 table2 |H|=10 |S|=150 run 4: BF 3.35 s, A1 3.44 s
+2026-12-02 18:04:21 fig67 |H|=5 scenario 60/100: 63 subsets (293 s so far)
+2026-12-02 18:04:27 table2 |H|=10 |S|=150 run 5: BF 3.13 s, A1 7.79 s
+2026-12-02 18:04:30 fig67 |H|=5 scenario 61/100: 63 subsets (302 s so far)
+2026-12-02 18:04:30 fig67 |H|=5 scenario 62/100: 7 subsets (302 s so far)
+2026-12-02 18:04:31 fig67 |H|=5 scenario 63/100: 15 subsets (303 s so far)
+2026-12-02 18:04:32 table2 |H|=10 |S|=150 run 6: BF 3.01 s, A1 2.22 s  RESULTS DIFFER
+2026-12-02 18:04:36 table4 |S|=8 run 8: BF 84.98 s, A2 14.25 s
+2026-12-02 18:04:36 fig67 |H|=5 scenario 64/100: 31 subsets (308 s so far)
+2026-12-02 18:04:38 table2 |H|=10 |S|=150 run 7: BF 3.03 s, A1 3.47 s
+2026-12-02 18:04:39 fig67 |H|=5 scenario 65/100: 31 subsets (311 s so far)
+2026-12-02 18:04:40 fig67 |H|=5 scenario 66/100: 31 subsets (312 s so far)
+2026-12-02 18:04:41 fig67 |H|=5 scenario 67/100: 15 subsets (313 s so far)
+2026-12-02 18:04:42 fig67 |H|=5 scenario 68/100: 15 subsets (315 s so far)
+2026-12-02 18:04:43 fig67 |H|=5 scenario 69/100: 15 subsets (315 s so far)
+2026-12-02 18:04:43 fig67 |H|=5 scenario 70/100: 3 subsets (315 s so far)
+2026-12-02 18:04:43 fig67 |H|=5 scenario 71/100: 3 subsets (315 s so far)
+2026-12-02 18:04:43 table2 |H|=10 |S|=150 run 8: BF 3.26 s, A1 1.28 s
+2026-12-02 18:04:50 fig67 |H|=5 scenario 72/100: 63 subsets (322 s so far)
+2026-12-02 18:04:50 table4 |S|=8 run 9: BF 6.94 s, A2 6.78 s
+2026-12-02 18:04:50 ===== table4 done in 376 s
+2026-12-02 18:04:50 all done; now run: python make_plots.py /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results
+2026-12-02 18:04:50 fig67 |H|=5 scenario 73/100: 7 subsets (322 s so far)
+2026-12-02 18:04:53 table2 |H|=10 |S|=150 run 9: BF 2.50 s, A1 7.96 s  RESULTS DIFFER
+2026-12-02 18:04:56 fig67 |H|=5 scenario 74/100: 63 subsets (329 s so far)
+2026-12-02 18:04:58 fig67 |H|=5 scenario 75/100: 31 subsets (330 s so far)
+2026-12-02 18:05:02 fig67 |H|=5 scenario 76/100: 63 subsets (334 s so far)
+2026-12-02 18:05:13 fig67 |H|=5 scenario 77/100: 63 subsets (345 s so far)
+2026-12-02 18:05:13 fig67 |H|=5 scenario 78/100: 15 subsets (345 s so far)
+2026-12-02 18:05:14 table2 |H|=10 |S|=200 run 0: BF 5.53 s, A1 15.49 s
+2026-12-02 18:05:25 table2 |H|=10 |S|=200 run 1: BF 4.72 s, A1 5.96 s
+2026-12-02 18:05:26 fig67 |H|=5 scenario 79/100: 63 subsets (358 s so far)
+2026-12-02 18:05:26 fig67 |H|=5 scenario 80/100: 15 subsets (358 s so far)
+2026-12-02 18:05:28 fig67 |H|=5 scenario 81/100: 31 subsets (360 s so far)
+2026-12-02 18:05:28 table5 |S|=10 run 7: A2 0.21 s, HC JSD 86.22 s, HC MB 0.09 s; largest irrelevant set 9 / 9 / 9
+2026-12-02 18:05:29 table5 |S|=10 run 8: A2 0.14 s, HC JSD 0.20 s, HC MB 0.19 s; largest irrelevant set 5 / 5 / 5
+2026-12-02 18:05:32 table5 |S|=10 run 9: A2 0.07 s, HC JSD 3.55 s, HC MB 0.04 s; largest irrelevant set 8 / 8 / 8
+2026-12-02 18:05:36 fig67 |H|=5 scenario 82/100: 63 subsets (368 s so far)
+2026-12-02 18:05:37 fig67 |H|=5 scenario 83/100: 15 subsets (369 s so far)
+2026-12-02 18:05:45 fig67 |H|=5 scenario 84/100: 63 subsets (378 s so far)
+2026-12-02 18:05:46 fig67 |H|=5 scenario 85/100: 15 subsets (378 s so far)
+2026-12-02 18:05:47 table2 |H|=10 |S|=200 run 2: BF 8.28 s, A1 13.39 s
+2026-12-02 18:05:50 fig67 |H|=5 scenario 86/100: 63 subsets (382 s so far)
+2026-12-02 18:05:52 fig67 |H|=5 scenario 87/100: 31 subsets (384 s so far)
+2026-12-02 18:05:59 fig67 |H|=5 scenario 88/100: 63 subsets (392 s so far)
+2026-12-02 18:06:04 table2 |H|=10 |S|=200 run 3: BF 4.95 s, A1 12.02 s
+2026-12-02 18:06:09 fig67 |H|=5 scenario 89/100: 63 subsets (401 s so far)
+2026-12-02 18:06:11 table2 |H|=10 |S|=200 run 4: BF 3.56 s, A1 3.94 s
+2026-12-02 18:06:14 fig67 |H|=5 scenario 90/100: 63 subsets (406 s so far)
+2026-12-02 18:06:19 table2 |H|=10 |S|=200 run 5: BF 3.24 s, A1 4.99 s  RESULTS DIFFER
+2026-12-02 18:06:24 fig67 |H|=5 scenario 91/100: 63 subsets (416 s so far)
+2026-12-02 18:06:25 fig67 |H|=5 scenario 92/100: 31 subsets (417 s so far)
+2026-12-02 18:06:25 fig67 |H|=5 scenario 93/100: 15 subsets (417 s so far)
+2026-12-02 18:06:30 fig67 |H|=5 scenario 94/100: 63 subsets (422 s so far)
+2026-12-02 18:06:31 fig67 |H|=5 scenario 95/100: 15 subsets (423 s so far)
+2026-12-02 18:06:37 table2 |H|=10 |S|=200 run 6: BF 6.48 s, A1 11.24 s
+2026-12-02 18:06:37 fig67 |H|=5 scenario 96/100: 63 subsets (429 s so far)
+2026-12-02 18:06:39 fig67 |H|=5 scenario 97/100: 31 subsets (431 s so far)
+2026-12-02 18:06:45 table2 |H|=10 |S|=200 run 7: BF 4.85 s, A1 2.87 s
+2026-12-02 18:06:53 table2 |H|=10 |S|=200 run 8: BF 3.85 s, A1 4.03 s
+2026-12-02 18:07:00 fig67 |H|=5 scenario 98/100: 63 subsets (452 s so far)
+2026-12-02 18:07:00 fig67 |H|=5 scenario 99/100: 31 subsets (453 s so far)
+2026-12-02 18:07:03 table2 |H|=10 |S|=200 run 9: BF 4.45 s, A1 5.42 s
+2026-12-02 18:07:03 ===== table2 done in 509 s
+2026-12-02 18:07:03 all done; now run: python make_plots.py /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results
+2026-12-02 18:07:12 fig67 |H|=5 scenario 100/100: 63 subsets (465 s so far)
+2026-12-02 18:07:12 ===== fig67 done in 519 s
+2026-12-02 18:07:12 all done; now run: python make_plots.py /media/beegfs/home/w068/w068343/Repositories/defeater_explanations/results
+2026-12-02 18:08:48 table5 |S|=14 run 0: A2 99.17 s, HC JSD 46.36 s, HC MB 50.35 s; largest irrelevant set 10 / 10 / 10
+2026-12-02 18:20:38 table5 |S|=14 run 1: A2 19.09 s, HC JSD 386.27 s, HC MB 304.64 s; largest irrelevant set 11 / 11 / 11
+2026-12-02 18:44:56 table5 |S|=14 run 2: A2 14.26 s, HC JSD 877.25 s, HC MB 566.06 s; largest irrelevant set 11 / 11 / 11
+2026-12-02 18:44:56 table5 |S|=14 run 3: A2 0.01 s, HC JSD 0.01 s, HC MB 0.01 s; largest irrelevant set 8 / 8 / 8
+2026-12-02 18:45:28 table5 |S|=14 run 4: A2 1.22 s, HC JSD 18.62 s, HC MB 12.06 s; largest irrelevant set 10 / 10 / 10
+2026-12-02 20:56:55 table5 |S|=14 run 5: A2 117.82 s, HC JSD 7767.00 s, HC MB 2.49 s; largest irrelevant set 13 / 13 / 13
+2026-12-02 20:58:35 table5 |S|=14 run 6: A2 1.49 s, HC JSD 63.21 s, HC MB 35.13 s; largest irrelevant set 11 / 11 / 11

@@ -1,6 +1,7 @@
 from defeater_explanations.map_independence import *
 from defeater_explanations.prunes import *
-from defeater_explanations.utils import TOL
+from defeater_explanations.utils import TOL, potential_to_array
+import scipy.stats
 
 
 def get_defeaters_brute_force(bn, ev_vars, hyp_vars, depth=np.inf):
@@ -308,18 +309,27 @@ def hypothesis(bn, ev_vars, hyp_vars, depth=np.inf):
     irr_ratio = []
 
     # Get the posterior and the argmax from the original MAP-query
-    posterior = map_query(bn, ev_vars=ev_vars, hyp_vars=hyp_vars)
-    y = posterior.argmax()[0][0]
+    hyp_vars = list(hyp_vars)
+    p_h = potential_to_array(map_query(bn, ev_vars=ev_vars, hyp_vars=hyp_vars), hyp_vars).ravel()
+    h_star = np.argmax(p_h)
 
     for i in range(0, len(S_split)):
         if i < depth:
             irr = 0
             total = 0
             for j in S_split[i]:
-                # If relevant
-                # print("Relevant:", list(j))
-                mapd = map_dependence(bn_pr, set_R=list(j), ev_vars=ev_vars, hyp_vars=hyp_vars, return_jsd=True,
-                                      full_jsd = True)
+                # One propagation gives Pr(H, R | e), and hence Pr(H | r, e) for every value r of R at once (same result
+                # as map_dependence(..., return_jsd=True, full_jsd=True), which needs one propagation per value r and
+                # whose JSD() compares toarray().ravel() of two potentials, i.e. assumes the same order of variables)
+                names = hyp_vars + list(j)
+                joint = potential_to_array(map_query(bn_pr, ev_vars=ev_vars, hyp_vars=names), names)
+                joint = joint.reshape(len(p_h), -1)                # rows: values of H; columns: values r of R
+                p_r = joint.sum(axis=0)
+                cond = joint[:, p_r > 0] / p_r[p_r > 0]            # Pr(H | r, e) for the r with Pr(r | e) > 0
+                relevant = bool(np.any(cond.max(axis=0) > (1 + TOL) * cond[h_star]))
+                m = (p_h[:, None] + cond) / 2
+                jsd = float(np.max((scipy.stats.entropy(p_h[:, None], m) + scipy.stats.entropy(cond, m)) / 2))
+                mapd = (relevant, jsd)
                 to_ret.append((mapd[0], mapd[1], len(j)))
                 if not mapd[0]:
                     irr = irr + 1

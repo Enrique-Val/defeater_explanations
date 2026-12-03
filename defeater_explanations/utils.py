@@ -4,7 +4,7 @@ import pyAgrum as gum
 import math
 import scipy
 
-TOL = 1e-9
+TOL = 1e-6
 
 
 from itertools import chain, combinations, product
