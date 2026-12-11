@@ -1,4 +1,29 @@
 from defeater_explanations.utils import *
+import scipy.stats
+
+# A set R of two or more nodes is checked with one propagation that gives the joint Pr(H, R | e), if this table has at
+# most JOINT_MAX entries; otherwise with one propagation per value r of R, as for single nodes
+JOINT_MAX = 10 ** 7
+
+
+def map_dependence_joint(bn, set_R, ev_vars, hyp_vars, y, return_jsd=False):
+    """map_dependence from one propagation: Pr(H, R | e) gives Pr(h, r | e) for all values h and r at once, and
+    comparing Pr(h, r | e) with Pr(h*, r | e) is the same as comparing Pr(h | r, e) with Pr(h* | r, e). Only values r
+    with Pr(r | e) > 0 are considered (Definition 1). With return_jsd, the JSD is the maximum over all these r."""
+    hyp_vars, set_R = list(hyp_vars), list(set_R)
+    names = hyp_vars + set_R
+    dims_h = [bn.variableFromName(h).domainSize() for h in hyp_vars]
+    joint = potential_to_array(map_query(bn, ev_vars=ev_vars, hyp_vars=names), names).reshape(int(np.prod(dims_h)), -1)
+    p_h = joint.sum(axis=1) / joint.sum()                       # Pr(H | e)
+    joint = joint[:, joint.sum(axis=0) > 0]                     # columns: values r with Pr(r | e) > 0
+    h_star = int(np.ravel_multi_index([int(y[h]) for h in hyp_vars], dims_h))
+    relevant = bool(np.any(joint.max(axis=0) > (1 + TOL) * joint[h_star]))
+    if not return_jsd:
+        return relevant
+    cond = joint / joint.sum(axis=0)                            # Pr(H | r, e), one column per r
+    m = (p_h[:, None] + cond) / 2
+    jsd = float(np.max((scipy.stats.entropy(p_h[:, None], m) + scipy.stats.entropy(cond, m)) / 2)) if cond.size else 0.0
+    return relevant, jsd
 
 
 # False if R is irrelevant/MAP-independent
@@ -27,6 +52,10 @@ def map_dependence(bn, set_R, ev_vars, hyp_vars, hyp_vars_assign=None, hyp_poste
             y = posterior.argmax()[0][0]
         else:
             y = posterior.argmax()[0][0]
+    # Sets of two or more nodes: one propagation for all values r (same decisions as the loop below)
+    names = list(hyp_vars) + list(set_R)
+    if len(set_R) > 1 and np.prod([bn.variableFromName(v).domainSize() for v in names], dtype=float) <= JOINT_MAX:
+        return map_dependence_joint(bn, set_R, ev_vars, hyp_vars, y, return_jsd)
     # Obtain domain of R
     omega_R = omega(set_R, bn=bn)
     # Definition 1 only considers values r with Pr(r | e) > 0; pyAgrum does not always reject the others as evidence
