@@ -1,6 +1,23 @@
 from defeater_explanations.map_independence import *
 from defeater_explanations.utils import *
 
+def is_irrelevant(bn, set_R, ev_vars, hyp_vars, posterior):
+    """map_independence of R, checked on fewer nodes: a node w of R that is d-separated from H given E and the other
+    nodes of R is left out, because R is irrelevant iff R without w is (Proposition 12, and subsets of irrelevant sets
+    are irrelevant). Each check then only goes through the values of the nodes that matter, which avoids checking all
+    value combinations of nodes that are far from H once the nodes between them and H are in R."""
+    keep = list(set_R)
+    removed = True
+    while removed:
+        removed = False
+        for w in list(keep):
+            rest = [v for v in keep if v != w]
+            if bn.isIndependent(w, hyp_vars, list(ev_vars.keys()) + rest):
+                keep = rest
+                removed = True
+    if not keep:
+        return True
+    return map_independence(bn, set_R=keep, ev_vars=ev_vars, hyp_vars=hyp_vars, hyp_posterior=posterior)
 
 
 def hill_climbing(bn, ev_vars, hyp_vars, depth=np.inf):
@@ -58,8 +75,7 @@ def hill_climbing(bn, ev_vars, hyp_vars, depth=np.inf):
             current_copy = current_irrelevant_set.copy()
             current_copy.append(i)
             new_irrelevant_singletons.pop(i)
-            irrel = map_independence(bn_pr, set_R=current_copy, ev_vars=ev_vars, hyp_vars=hyp_vars,
-                                     hyp_posterior=posterior)
+            irrel = is_irrelevant(bn_pr, current_copy, ev_vars, hyp_vars, posterior)
             if irrel:
                 current_irrelevant_set = current_copy
 
@@ -153,8 +169,7 @@ def hill_climbing_mb(bn, ev_vars, hyp_vars, depth=np.inf):
             current_copy = current_irrelevant_set.copy()
             current_copy.append(i)
             # print(current_copy)
-            irrel = map_independence(bn_pr, set_R=current_copy, ev_vars=ev_vars, hyp_vars=hyp_vars,
-                                     hyp_posterior=posterior)
+            irrel = is_irrelevant(bn_pr, current_copy, ev_vars, hyp_vars, posterior)
             new_irrelevant_singletons.remove(i)
             if irrel:
                 current_irrelevant_set.append(i)
